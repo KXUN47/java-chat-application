@@ -24,6 +24,7 @@
         <dependency>
             <groupId>com.matlasystems.chat</groupId>
             <artifactId>chat-common</artifactId>
+            <version>${project.version}</version>
         </dependency>
 
         <!-- Spring Boot Core -->
@@ -69,11 +70,6 @@
         <plugins>
 
             <!-- Spring Boot -->
-
-            <plugin>
-                <groupId>org.springframework.boot</groupId>
-                <artifactId>spring-boot-maven-plugin</artifactId>
-            </plugin>
 
             <!-- Unit Tests -->
 
