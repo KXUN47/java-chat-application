@@ -15,6 +15,8 @@ public class UserSummary {
     private String status;
 
     public UserSummary() {
+
+        // Required by Jackson 
     }
 
     public UserSummary(Long id,

@@ -8,6 +8,8 @@ import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
+@SuppressWarnings({"PMD.AvoidUsingHardCodedIP",
+"PMD.AvoidAccessibilityAlteration"})
 class NetworkConstantsTest {
 
     @Test
@@ -16,8 +18,9 @@ class NetworkConstantsTest {
         assertEquals("localhost",
                 NetworkConstants.DEFAULT_HOST);
 
+        
         assertEquals("127.0.0.1",
-                NetworkConstants.LOCALHOST);
+                NetworkConstants.LOCALHOST_IPV4);
 
         assertEquals(8080,
                 NetworkConstants.DEFAULT_PORT);

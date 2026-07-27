@@ -16,10 +16,11 @@ public class RegisterRequest {
     private String confirmPassword;
 
     public RegisterRequest() {
-
+        // Required by Jackson 
     }
 
-    public RegisterRequest(String username,String firstName,String lastName,String email,String password, String confirmPassword) {
+    public RegisterRequest(String username,String firstName,String lastName,String email,
+                            String password, String confirmPassword) {
 
         this.username = username;
         this.firstName = firstName;

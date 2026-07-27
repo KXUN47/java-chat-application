@@ -20,6 +20,8 @@ public class UserRequest {
     private String confirmPassword;
 
     public UserRequest() {
+
+        // Required by Jackson 
     }
 
     public UserRequest(String username,

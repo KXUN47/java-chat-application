@@ -13,6 +13,8 @@ public class UpdateUserRequest {
     private String email;
 
     public UpdateUserRequest() {
+
+        // Required by Jackson 
     }
 
     public UpdateUserRequest(String firstName,

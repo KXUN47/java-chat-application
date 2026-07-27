@@ -68,6 +68,8 @@ public class Conversation {
      * Default constructor.
      */
     public Conversation() {
+
+        // Required by Jackson 
     }
 
     /**

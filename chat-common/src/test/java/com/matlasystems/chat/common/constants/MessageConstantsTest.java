@@ -39,6 +39,8 @@ class MessageConstantsTest {
 
     }
 
+
+    @SuppressWarnings("PMD.AvoidAccessibilityAlteration")
     @Test
     void shouldHavePrivateConstructor() throws Exception {
 

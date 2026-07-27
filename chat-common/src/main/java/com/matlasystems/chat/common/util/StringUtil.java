@@ -1,4 +1,5 @@
 package com.matlasystems.chat.common.util;
+import java.util.Locale;
 
 public final class StringUtil {
 
@@ -41,7 +42,7 @@ public final class StringUtil {
         }
 
         return Character.toUpperCase(value.charAt(0))
-                + value.substring(1).toLowerCase();
+                + value.substring(1).toLowerCase(Locale.ROOT);
     }
 
     public static String capitalizeWords(String value) {

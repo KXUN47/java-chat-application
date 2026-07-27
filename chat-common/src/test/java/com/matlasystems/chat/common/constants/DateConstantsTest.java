@@ -51,6 +51,8 @@ class DateConstantsTest {
 
     }
 
+
+    @SuppressWarnings("PMD.AvoidAccessibilityAlteration")
     @Test
     void shouldHavePrivateConstructor() throws Exception {
 

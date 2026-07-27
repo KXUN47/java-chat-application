@@ -21,6 +21,8 @@ public class NotificationSettingsRequest {
     private boolean vibrationEnabled;
 
     public NotificationSettingsRequest() {
+
+        // Required by Jackson 
     }
 
     public NotificationSettingsRequest(Long userId,

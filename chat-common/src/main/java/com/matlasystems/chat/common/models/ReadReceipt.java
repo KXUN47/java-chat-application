@@ -16,6 +16,8 @@ public class ReadReceipt {
     private LocalDateTime readAt;
 
     public ReadReceipt() {
+
+        // Required by Jackson 
     }
 
     public ReadReceipt(Long id,

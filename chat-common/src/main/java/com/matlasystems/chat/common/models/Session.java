@@ -41,6 +41,8 @@ public class Session {
     private boolean active;
 
     public Session() {
+
+        // Required by Jackson 
     }
 
     public Session(Long id,

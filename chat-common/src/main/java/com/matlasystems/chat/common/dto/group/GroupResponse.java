@@ -23,6 +23,8 @@ public class GroupResponse {
     private String updatedAt;
 
     public GroupResponse() {
+
+        // Required by Jackson 
     }
 
     public GroupResponse(Long id,

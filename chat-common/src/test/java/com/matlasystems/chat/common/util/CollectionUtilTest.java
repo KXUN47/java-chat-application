@@ -1,17 +1,26 @@
 package com.matlasystems.chat.common.util;
 
-import com.matlasystems.chat.common.exceptions.ValidationException;
-import org.junit.jupiter.api.DisplayName;
-import org.junit.jupiter.api.Test;
-
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertSame;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+import org.junit.jupiter.api.DisplayName;
+import org.junit.jupiter.api.Test;
+
+
+
+import com.matlasystems.chat.common.exceptions.ValidationException;
 
 class CollectionUtilTest {
 
@@ -154,12 +163,11 @@ class CollectionUtilTest {
     @DisplayName("Should return same set instance")
     void shouldReturnSameSetInstance() {
 
-        HashSet<String> set = new HashSet<>();
+        Set<String> set = new HashSet<>();
 
         set.add("Admin");
 
-        assertSame(set,
-                CollectionUtil.emptyIfNull(set));
+        assertSame(set,CollectionUtil.emptyIfNull(set));
 
     }
 

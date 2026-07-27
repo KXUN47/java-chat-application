@@ -21,6 +21,8 @@ public class User {
 
     public User() {
 
+        // Required by Jackson 
+
     }
 
     public User(Long id,String username, String firstName, String lastName, String email,

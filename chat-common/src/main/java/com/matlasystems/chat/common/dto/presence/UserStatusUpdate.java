@@ -11,6 +11,8 @@ public class UserStatusUpdate {
     private String status;
 
     public UserStatusUpdate() {
+
+        // Required by Jackson 
     }
 
     public UserStatusUpdate(Long userId,

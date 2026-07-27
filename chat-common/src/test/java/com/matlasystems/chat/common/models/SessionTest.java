@@ -9,6 +9,7 @@ import org.junit.jupiter.api.Test;
 
 import com.matlasystems.chat.common.enums.DeviceType;
 
+@SuppressWarnings("PMD.AvoidUsingHardCodedIP")
 class SessionTest {
 
     @Test

@@ -1,15 +1,19 @@
 package com.matlasystems.chat.common.util;
 
-import static org.junit.jupiter.api.Assertions.*;
-
 import java.net.InetAddress;
 
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import com.matlasystems.chat.common.constants.NetworkConstants;
 import com.matlasystems.chat.common.exceptions.NetworkException;
 
+@SuppressWarnings("PMD.AvoidUsingHardCodedIP")
 class NetworkUtilTest {
 
     @Test

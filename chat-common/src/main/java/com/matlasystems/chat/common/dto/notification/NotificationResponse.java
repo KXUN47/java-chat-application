@@ -25,6 +25,8 @@ public class NotificationResponse {
     private String actionUrl;
 
     public NotificationResponse() {
+
+        // Required by Jackson 
     }
 
     public NotificationResponse(Long id,

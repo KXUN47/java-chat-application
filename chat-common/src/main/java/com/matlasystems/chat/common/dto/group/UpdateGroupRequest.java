@@ -15,6 +15,8 @@ public class UpdateGroupRequest {
     private boolean privateGroup;
 
     public UpdateGroupRequest() {
+
+        // Required by Jackson 
     }
 
     public UpdateGroupRequest(Long groupId,

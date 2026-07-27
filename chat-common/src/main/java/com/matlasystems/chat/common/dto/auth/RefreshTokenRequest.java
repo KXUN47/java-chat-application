@@ -11,7 +11,7 @@ public class RefreshTokenRequest {
     private String refreshToken;
 
     public RefreshTokenRequest() {
-
+        // Required by Jackson
     }
 
     public RefreshTokenRequest(String refreshToken) {

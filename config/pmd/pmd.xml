@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<ruleset
+    name="Chat Platform PMD"
+    xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+      http://pmd.sourceforge.net/ruleset/2.0.0
+      https://pmd.github.io/schema/ruleset_2_0_0.xsd">
+
+    <description>
+
+        Chat Platform PMD Rules
+
+    </description>
+
+    <!-- Import the official quickstart -->
+    <rule ref="rulesets/java/quickstart.xml"/>
+
+    <!-- Ignore generated code -->
+    <exclude-pattern>.*/target/.*</exclude-pattern>
+    <exclude-pattern>.*/generated/.*</exclude-pattern>
+
+</ruleset>

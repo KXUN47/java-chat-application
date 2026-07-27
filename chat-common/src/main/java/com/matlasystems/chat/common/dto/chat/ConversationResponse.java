@@ -17,6 +17,7 @@ public class ConversationResponse {
 
     public ConversationResponse() {
 
+        // Required by Jackson 
     }
 
     public ConversationResponse(Long conversationId,String conversationName,String conversationType,

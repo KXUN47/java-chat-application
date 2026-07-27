@@ -13,6 +13,8 @@ public class LoginRequest {
 
     public LoginRequest() {
 
+        // Required by Jackson
+
     }
 
     public LoginRequest(String email, String password) {

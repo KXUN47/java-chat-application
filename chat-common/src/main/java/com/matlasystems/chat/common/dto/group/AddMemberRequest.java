@@ -11,6 +11,8 @@ public class AddMemberRequest {
     private Long userId;
 
     public AddMemberRequest() {
+
+        // Required by Jackson 
     }
 
     public AddMemberRequest(Long groupId,

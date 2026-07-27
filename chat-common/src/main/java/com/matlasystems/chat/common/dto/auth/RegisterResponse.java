@@ -15,6 +15,8 @@ public class RegisterResponse {
     private String message;
 
     public RegisterResponse() {
+
+        // Required by Jackson 
     }
 
     public RegisterResponse(Long id,

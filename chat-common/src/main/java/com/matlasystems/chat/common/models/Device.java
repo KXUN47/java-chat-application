@@ -36,6 +36,8 @@ public class Device {
     private LocalDateTime lastLogin;
 
     public Device() {
+
+        // Required by Jackson 
     }
 
     public Device(Long id,

@@ -22,6 +22,8 @@ public class Reaction {
     private LocalDateTime reactedAt;
 
     public Reaction() {
+
+        // Required by Jackson 
     }
 
     public Reaction(Long id,

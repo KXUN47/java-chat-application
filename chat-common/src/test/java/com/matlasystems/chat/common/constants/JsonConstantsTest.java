@@ -29,6 +29,8 @@ class JsonConstantsTest {
 
     }
 
+
+    @SuppressWarnings("PMD.AvoidAccessibilityAlteration")
     @Test
     void shouldHavePrivateConstructor() throws Exception {
 

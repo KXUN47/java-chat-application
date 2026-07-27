@@ -22,6 +22,8 @@ public class Contact {
      */
     public Contact() {
 
+        // Required by Jackson 
+
     }
 
     /**

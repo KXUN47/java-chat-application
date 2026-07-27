@@ -20,6 +20,8 @@ public class UserResponse {
     private String status;
 
     public UserResponse() {
+
+        // Required by Jackson 
     }
 
     public UserResponse(Long id,

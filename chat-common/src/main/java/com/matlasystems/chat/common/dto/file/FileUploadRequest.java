@@ -22,6 +22,8 @@ public class FileUploadRequest {
     private String description;
 
     public FileUploadRequest() {
+
+        // Required by Jackson 
     }
 
     public FileUploadRequest(Long senderId,

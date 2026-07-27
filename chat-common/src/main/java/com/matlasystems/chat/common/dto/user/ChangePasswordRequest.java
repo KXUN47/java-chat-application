@@ -13,6 +13,8 @@ public class ChangePasswordRequest {
     private String confirmPassword;
 
     public ChangePasswordRequest() {
+
+        // Required by Jackson 
     }
 
     public ChangePasswordRequest(String currentPassword,

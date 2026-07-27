@@ -15,6 +15,8 @@ public class TypingIndicator {
     private boolean typing;
 
     public TypingIndicator() {
+
+        // Required by Jackson 
     }
 
     public TypingIndicator(Long conversationId,

@@ -1,7 +1,12 @@
-import java.io.*;
-import java.net.*;
-import java.time.*;
-import java.time.format.*;
+package com.matlasystems.chat.server;
+
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.io.PrintWriter;
+import java.net.Socket;
+import java.time.LocalTime;
+import java.time.format.DateTimeFormatter;
 
 //Every connected client gets its own execution thread
 public class ClientHandler extends Thread {
@@ -36,7 +41,7 @@ public class ClientHandler extends Thread {
 
             for (ClientHandler client : Server.clients) {
                 
-                if(client != this){
+                if(!client.equals(this)){
                     client.sendMessage(message);
                 }
                 
@@ -93,7 +98,7 @@ public class ClientHandler extends Thread {
         try {
 
             System.out.println("-----------------------------");
-            System.out.println("Thread Started : " + Thread.currentThread().getName());
+            System.out.println("Thread Started : " + currentThread().getName());
 
             System.out.println("Client Address : " + clientSocket.getInetAddress());
 
@@ -134,7 +139,7 @@ public class ClientHandler extends Thread {
                 // LOGIN
                 // -----------------------------
 
-                if (command.equalsIgnoreCase("LOGIN")){
+                if ("LOGIN".equalsIgnoreCase(command)) {
 
                     //Has this client already logged in?
                     if(username != null) {
@@ -163,7 +168,8 @@ public class ClientHandler extends Thread {
 
                         writer.println("ERROR Username " + username + "' is already in use.");
 
-                        System.out.println(ConsoleColors.RED + "[LOGIN FAILED] Duplicate username: " + username + ConsoleColors.RESET);
+                        System.out.println(ConsoleColors.RED + "[LOGIN FAILED] Duplicate username: " 
+                        + username + ConsoleColors.RESET);
 
                         continue;
                     }
@@ -190,14 +196,16 @@ public class ClientHandler extends Thread {
                     //Send welcome message only to this client
                     writer.println("WELCOME " + username);
 
-                    System.out.println(ConsoleColors.GREEN + "[LOGIN] " + username + " connected from " + clientSocket.getInetAddress() 
+                    System.out.println(ConsoleColors.GREEN + "[LOGIN] " + username + 
+                    " connected from " + clientSocket.getInetAddress() 
                     + ConsoleColors.RESET);
 
                     //Notify every connected client
                     //broadcast(username + " joined the chat");
                     broadcast("[" + getCurrentTime() + "]" + "***   " + username + "    joined the chat ****");
 
-                    System.out.println(ConsoleColors.BOLD_WHITE + "Users Online :   " + Server.clients.size() + ConsoleColors.RESET);
+                    System.out.println(ConsoleColors.BOLD_WHITE + 
+                    "Users Online :   " + Server.clients.size() + ConsoleColors.RESET);
                     
                     continue;
                 }
@@ -206,13 +214,14 @@ public class ClientHandler extends Thread {
                 // MESSAGE
                 // -------------------------------------
 
-                else if (command.equalsIgnoreCase("MSG")) {
+                else if ("MSG".equalsIgnoreCase(command)) {
 
                     if (username == null) {
 
                         writer.println("ERROR Please login first");
 
-                        System.out.println(ConsoleColors.RED + "[ERROR] User attempted to send a message before logging in." + ConsoleColors.RESET);
+                        System.out.println(ConsoleColors.RED + 
+                        "[ERROR] User attempted to send a message before logging in." + ConsoleColors.RESET);
 
                         continue;
                     }
@@ -221,7 +230,8 @@ public class ClientHandler extends Thread {
 
                         writer.println("ERROR Message cannot be empty");
 
-                        System.out.println(ConsoleColors.RED + "[ERROR] Empty message from " + username + ConsoleColors.RESET);
+                        System.out.println(ConsoleColors.RED + 
+                        "[ERROR] Empty message from " + username + ConsoleColors.RESET);
 
                         continue;
                     }
@@ -237,7 +247,8 @@ public class ClientHandler extends Thread {
                     //writer.println("MESSAGE RECEIVED");
 
                 }
-                else if (command.equalsIgnoreCase("PM")) {
+
+                else if ("PM".equalsIgnoreCase(command)) {
 
                     //User must be logged in
                     if (username == null) {
@@ -259,6 +270,7 @@ public class ClientHandler extends Thread {
                     String recipientName = parts[1];
 
                     //Cannot message yourself
+                    
                     if (recipientName.equalsIgnoreCase(username)) {
 
                         writer.println("ERROR You cannot send a private message to yourself.");
@@ -305,7 +317,7 @@ public class ClientHandler extends Thread {
                 // QUIT
                 // ------------------------------
 
-                else if (command.equalsIgnoreCase("QUIT")) {
+                else if ("QUIT".equalsIgnoreCase(command)) {
                     
                     writer.println("GOODBYE");
 
@@ -350,10 +362,15 @@ public class ClientHandler extends Thread {
             try{
 
                 if(reader != null)
+                {
                     reader.close();
+                }
 
                 if(writer != null)
+                {
                     writer.close();
+
+                }
 
                 if(clientSocket != null && !clientSocket.isClosed()){
                     clientSocket.close();

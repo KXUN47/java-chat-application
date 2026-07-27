@@ -26,6 +26,8 @@ public class PaginationResponse<T> {
 
     public PaginationResponse() {
 
+        // Required by Jackson 
+
     }
 
     public PaginationResponse(List<T> content,

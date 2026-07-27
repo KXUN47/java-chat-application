@@ -23,6 +23,8 @@ public class UserPresenceResponse {
     private boolean inCall;
 
     public UserPresenceResponse() {
+
+        // Required by Jackson 
     }
 
     public UserPresenceResponse(Long userId,

@@ -82,6 +82,8 @@ public class Message {
      * Default constructor.
      */
     public Message() {
+
+        // Required by Jackson 
     }
 
     /**

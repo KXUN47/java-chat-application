@@ -1,9 +1,12 @@
 package com.matlasystems.chat.common.util;
 
-import com.matlasystems.chat.common.exceptions.JsonException;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import com.matlasystems.chat.common.exceptions.JsonException;
 
 class JsonUtilTest {
 
@@ -14,6 +17,8 @@ class JsonUtilTest {
         public int age;
 
         public Person() {
+
+                // Required by Jackson 
         }
 
         public Person(String name,

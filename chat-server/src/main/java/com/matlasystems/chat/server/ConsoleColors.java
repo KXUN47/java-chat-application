@@ -1,3 +1,5 @@
+package com.matlasystems.chat.server;
+
 public class ConsoleColors {
 
     // Reset

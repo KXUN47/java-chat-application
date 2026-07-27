@@ -27,6 +27,8 @@ public class Notification {
     private LocalDateTime readAt;
 
     public Notification() {
+
+        // Required by Jackson 
     }
 
     public Notification(Long id,

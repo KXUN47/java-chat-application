@@ -26,6 +26,8 @@ public class AttachmentResponse {
     private String uploadedAt;
 
     public AttachmentResponse() {
+
+        // Required by Jackson 
     }
 
     public AttachmentResponse(Long attachmentId,

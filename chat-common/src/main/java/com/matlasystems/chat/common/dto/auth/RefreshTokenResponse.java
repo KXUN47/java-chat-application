@@ -12,7 +12,7 @@ public class RefreshTokenResponse {
     private String tokenType;
 
     public RefreshTokenResponse() {
-        
+        // Required by Jackson        
     }
 
     public RefreshTokenResponse(String accessToken, String refreshToken, String tokenType) {

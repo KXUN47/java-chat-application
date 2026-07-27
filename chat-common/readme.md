@@ -123,3 +123,27 @@ Attachment
 Purpose:
 
 These models can be shared across services without exposing database-specific details.
+
+
+
+# Chat Platform
+
+[![Chat Platform CI](https://github.com/KXUN47/java-chat-application/actions/workflows/ci.yml/badge.svg)](https://github.com/KXUN47/java-chat-application/actions/workflows/ci.yml)
+
+![Java](https://img.shields.io/badge/Java-21-blue)
+
+![Maven](https://img.shields.io/badge/Maven-3.9-red)
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.5-brightgreen)
+
+![License](https://img.shields.io/github/license/KXUN47/chat-platform)
+
+![Release](https://img.shields.io/github/v/release/KXUN47/chat-platform)
+
+![Stars](https://img.shields.io/github/stars/KXUN47/chat-platform)
+
+![Forks](https://img.shields.io/github/forks/KXUN47/chat-platform)
+
+![Issues](https://img.shields.io/github/issues/KXUN47/chat-platform)
+
+![PRs](https://img.shields.io/github/issues-pr/KXUN47/chat-platform)

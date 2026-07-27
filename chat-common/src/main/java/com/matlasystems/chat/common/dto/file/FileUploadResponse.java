@@ -24,6 +24,8 @@ public class FileUploadResponse {
     private boolean uploaded;
 
     public FileUploadResponse() {
+
+        // Required by Jackson 
     }
 
     public FileUploadResponse(Long fileId,

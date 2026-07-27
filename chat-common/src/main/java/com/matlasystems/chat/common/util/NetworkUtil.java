@@ -47,8 +47,8 @@ public final class NetworkUtil {
             return false;
         }
 
-        return host.equalsIgnoreCase(NetworkConstants.DEFAULT_HOST)
-                || host.equals(NetworkConstants.LOCALHOST);
+        return NetworkConstants.DEFAULT_HOST.equalsIgnoreCase(host)
+                || NetworkConstants.LOCALHOST_IPV4.equals(host);
 
     }
 

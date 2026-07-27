@@ -1,14 +1,13 @@
 package com.matlasystems.chat.common.util;
 
-import com.matlasystems.chat.common.constants.CollectionConstants;
-import com.matlasystems.chat.common.exceptions.ValidationException;
-
-import java.util.ArrayList;
+//import com.matlasystems.chat.common.constants.CollectionConstants;
 import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+
+import com.matlasystems.chat.common.exceptions.ValidationException;
 
 public final class CollectionUtil {
 

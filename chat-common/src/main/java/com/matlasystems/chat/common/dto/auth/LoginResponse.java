@@ -1,22 +1,29 @@
-/*
-Returns the authentication result after a successful login
-
-*/
-
 package com.matlasystems.chat.common.dto.auth;
 
+/**
+ * Represents the authentication result returned after a successful login.
+ */
 public class LoginResponse {
 
     private String accessToken;
     private String refreshToken;
     private String tokenType = "Bearer";
 
+    /**
+     * Default constructor required by Jackson for JSON deserialization.
+     */
     public LoginResponse() {
-
+        // Required by Jackson
     }
 
-    public LoginResponse(String accessToken,String refreshToken,String tokenType) {
-
+    /**
+     * Creates a login response.
+     *
+     * @param accessToken  JWT access token
+     * @param refreshToken JWT refresh token
+     * @param tokenType    Authentication scheme (typically "Bearer")
+     */
+    public LoginResponse(String accessToken, String refreshToken, String tokenType) {
         this.accessToken = accessToken;
         this.refreshToken = refreshToken;
         this.tokenType = tokenType;
@@ -36,7 +43,7 @@ public class LoginResponse {
 
     public void setRefreshToken(String refreshToken) {
         this.refreshToken = refreshToken;
-    }    
+    }
 
     public String getTokenType() {
         return tokenType;
@@ -44,5 +51,5 @@ public class LoginResponse {
 
     public void setTokenType(String tokenType) {
         this.tokenType = tokenType;
-    }   
+    }
 }

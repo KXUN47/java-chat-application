@@ -33,6 +33,7 @@ class ApplicationConstantsTest {
 
     }
 
+    @SuppressWarnings("PMD.AvoidAccessibilityAlteration")
     @Test
     void shouldHavePrivateConstructor() throws Exception {
 

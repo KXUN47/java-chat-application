@@ -1,11 +1,12 @@
 package com.matlasystems.chat.common.util;
 
-import com.matlasystems.chat.common.constants.ValidationConstants;
-import com.matlasystems.chat.common.exceptions.ValidationException;
+import static org.junit.jupiter.api.Assertions.assertDoesNotThrow;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import com.matlasystems.chat.common.constants.ValidationConstants;
+import com.matlasystems.chat.common.exceptions.ValidationException;
 
 class ValidationUtilTest {
 

@@ -1,11 +1,12 @@
 package com.matlasystems.chat.common.models;
 
-import com.matlasystems.chat.common.enums.FileType;
-import org.junit.jupiter.api.Test;
-
 import java.time.LocalDateTime;
 
-import static org.junit.jupiter.api.Assertions.*;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import org.junit.jupiter.api.Test;
+
+import com.matlasystems.chat.common.enums.FileType;
 
 class AttachmentTest {
 

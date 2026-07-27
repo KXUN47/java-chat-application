@@ -20,6 +20,8 @@ public class MessageResponse {
     private String sentAt;
 
     public MessageResponse() {
+
+        // Required by Jackson 
     }
 
     public MessageResponse(Long id,

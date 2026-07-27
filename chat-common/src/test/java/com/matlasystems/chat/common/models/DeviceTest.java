@@ -8,10 +8,12 @@ import static org.junit.jupiter.api.Assertions.assertNotEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
+
 import org.junit.jupiter.api.Test;
 
 import com.matlasystems.chat.common.enums.DeviceType;
 
+@SuppressWarnings("PMD.AvoidUsingHardCodedIP")
 class DeviceTest {
 
     @Test
@@ -33,7 +35,6 @@ class DeviceTest {
         assertNull(device.getLocation());
         assertFalse(device.isTrusted());
         assertNull(device.getLastLogin());
-
     }
 
     @Test
@@ -68,7 +69,6 @@ class DeviceTest {
         assertEquals("Pretoria", device.getLocation());
         assertTrue(device.isTrusted());
         assertEquals(loginTime, device.getLastLogin());
-
     }
 
     @Test
@@ -103,7 +103,6 @@ class DeviceTest {
         assertEquals("Johannesburg", device.getLocation());
         assertTrue(device.isTrusted());
         assertEquals(loginTime, device.getLastLogin());
-
     }
 
     @Test
@@ -117,7 +116,6 @@ class DeviceTest {
 
         assertEquals(first, second);
         assertEquals(first.hashCode(), second.hashCode());
-
     }
 
     @Test
@@ -130,7 +128,6 @@ class DeviceTest {
         second.setId(2L);
 
         assertNotEquals(first, second);
-
     }
 
     @Test
@@ -140,7 +137,6 @@ class DeviceTest {
         device.setId(1L);
 
         assertNotEquals(null, device);
-
     }
 
     @Test
@@ -150,7 +146,6 @@ class DeviceTest {
         device.setId(1L);
 
         assertNotEquals(device, "Device");
-
     }
 
     @Test
@@ -160,7 +155,6 @@ class DeviceTest {
         device.setId(1L);
 
         assertEquals(java.util.Objects.hash(1L), device.hashCode());
-
     }
 
     @Test
@@ -181,7 +175,5 @@ class DeviceTest {
         assertTrue(result.contains("userId=100"));
         assertTrue(result.contains("DESKTOP"));
         assertTrue(result.contains("Office Laptop"));
-
     }
-
 }

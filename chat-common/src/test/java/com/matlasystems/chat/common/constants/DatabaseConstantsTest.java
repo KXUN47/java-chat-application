@@ -30,6 +30,7 @@ class DatabaseConstantsTest {
 
     }
 
+    @SuppressWarnings("PMD.AvoidAccessibilityAlteration")
     @Test
     void shouldHavePrivateConstructor() throws Exception {
 

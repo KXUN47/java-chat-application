@@ -82,8 +82,10 @@ public class ValidationErrorResponse {
 
         private String field;
         private String message;
+        
         public FieldValidationError(){
 
+            // Required by Jackson
         }
 
         public FieldValidationError(String field, String message) {

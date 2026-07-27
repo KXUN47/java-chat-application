@@ -33,6 +33,8 @@ public class Attachment {
     private LocalDateTime uploadedAt;
 
     public Attachment() {
+
+        // Required by Jackson 
     }
 
     public Attachment(Long id,

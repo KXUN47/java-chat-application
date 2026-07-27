@@ -32,6 +32,8 @@ class IdConstantsTest {
 
     }
 
+
+    @SuppressWarnings("PMD.AvoidAccessibilityAlteration")
     @Test
     void shouldHavePrivateConstructor() throws Exception {
 

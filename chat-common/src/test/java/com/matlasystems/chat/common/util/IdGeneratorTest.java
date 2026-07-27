@@ -1,10 +1,13 @@
 package com.matlasystems.chat.common.util;
 
-import com.matlasystems.chat.common.constants.IdConstants;
-import com.matlasystems.chat.common.exceptions.IdGenerationException;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertThrows;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.Test;
 
-import static org.junit.jupiter.api.Assertions.*;
+import com.matlasystems.chat.common.constants.IdConstants;
+import com.matlasystems.chat.common.exceptions.IdGenerationException;
 
 class IdGeneratorTest {
 

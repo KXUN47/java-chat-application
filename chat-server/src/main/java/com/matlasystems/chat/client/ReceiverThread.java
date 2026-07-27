@@ -1,4 +1,7 @@
-import java.io.*;
+package com.matlasystems.chat.client;
+
+import java.io.BufferedReader;
+import java.io.IOException;
 import java.net.SocketException;
 
 public class ReceiverThread extends Thread {
@@ -29,7 +32,7 @@ public class ReceiverThread extends Thread {
             System.out.println("Closing client...");
             System.out.println("=============================");
 
-            ClientState.running = false;
+            ClientState.RUNNING.set(false);
 
             System.exit(0);
 
@@ -40,7 +43,7 @@ public class ReceiverThread extends Thread {
             System.out.println("Connection closed by server.");
             System.out.println("=============================");
 
-            ClientState.running = false;
+            ClientState.RUNNING.set(false);
 
             System.exit(0);
         } catch (IOException e) {
@@ -50,7 +53,7 @@ public class ReceiverThread extends Thread {
             System.out.println("Connection lost.");
             System.out.println("===============================");
 
-            ClientState.running = false;
+            ClientState.RUNNING.set(false);
 
             System.exit(0);
         }

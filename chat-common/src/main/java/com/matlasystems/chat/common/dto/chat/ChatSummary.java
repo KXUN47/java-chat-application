@@ -15,6 +15,8 @@ public class ChatSummary {
     private boolean online;
 
     public ChatSummary() {
+
+        // Required by Jackson 
     }
 
     public ChatSummary(Long conversationId,

@@ -13,7 +13,8 @@ class MessageResponseTest {
 
     @Test
     void shouldCreateMessageResponseUsingConstructor() {
-        MessageResponse response = new MessageResponse(1L, 2L, 3L, 4L, "jane", "Hello", "TEXT", "SENT", "2026-07-17T10:00:00");
+        MessageResponse response = new 
+            MessageResponse(1L, 2L, 3L, 4L, "jane", "Hello", "TEXT", "SENT", "2026-07-17T10:00:00");
 
         assertEquals(1L, response.getId());
         assertEquals(2L, response.getSenderId());

@@ -37,6 +37,8 @@ public class Group {
     private LocalDateTime updatedAt;
 
     public Group() {
+
+        // Required by Jackson 
     }
 
     public Group(Long id,

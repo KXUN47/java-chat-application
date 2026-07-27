@@ -15,6 +15,8 @@ public class CreateGroupRequest {
     private Long ownerId;
 
     public CreateGroupRequest() {
+
+        // Required by Jackson 
     }
 
     public CreateGroupRequest(String name,

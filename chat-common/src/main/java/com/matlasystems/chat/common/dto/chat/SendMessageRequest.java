@@ -14,6 +14,8 @@ public class SendMessageRequest {
     private String messageType;
 
     public SendMessageRequest() {
+
+        // Required by Jackson 
     }
 
     public SendMessageRequest(Long senderId,

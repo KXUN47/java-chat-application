@@ -10,7 +10,8 @@ public final class NetworkConstants {
      */
     public static final String DEFAULT_HOST = "localhost";
 
-    public static final String LOCALHOST = "127.0.0.1";
+    @SuppressWarnings("PMD.AvoidUsingHardCodedIP")
+    public static final String LOCALHOST_IPV4 = "127.0.0.1";
 
     public static final int DEFAULT_PORT = 8080;
 
